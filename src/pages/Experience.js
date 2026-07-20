@@ -3,34 +3,31 @@ import { FaArrowRightLong } from "react-icons/fa6";
 
 const Experience = () => {
   const experiences = [
-   {
-    title: "Frontend Developer (Intern)",
-    company: "Buzdealz Pvt Ltd",
-    description: [
-      "Developed and managed the complete frontend of BuzDealz.com",
-      "Built a fully responsive and user-friendly interface",
-      "Integrated frontend seamlessly with backend APIs",
-      "Maintained and updated features regularly for performance improvements",
-      "Optimized UI/UX for smooth and consistent user experience"
-    ],
-    period: "July 2025 - March 2026",
-    time: "9 Months",
-  },
     {
-      title: "Web Developer (Part Time)",
-      company: "Viarsh Technologies",
-      description:
-        "Developing responsive websites and web apps, collaborating with the team to deliver high-quality solutions using modern web technologies.",
-      period: "March 2025 - July 2025",
-      time: "3 Months",
+      title: "Senior Software Engineer",
+      company: "Techxot",
+      description: [
+        "Developed scalable web applications using Next.js, React, and TypeScript.",
+        "Built and maintained a Storybook library with 60+ reusable UI components.",
+        "Integrated REST APIs and Headless CMS solutions (Sitecore & Umbraco).",
+        "Optimized application performance, accessibility, and responsive UI.",
+        "Collaborated with cross-functional teams to deliver enterprise web solutions.",
+      ],
+      period: "Jan 2026 – Present",
+      time: "4+ Months",
     },
     {
-      title: "Full Stack Web Developer (Intern)",
-      company: "Koshank Pvt Ltd",
-      description:
-        "Developed a responsive company website for Koshank with API integration, ensuring a seamless user experience. Also contributed to client projects.",
-      period: "Feb 2025 - May 2025",
-      time: "3 Months",
+      title: "Software Engineer",
+      company: "Solace Infotech Pvt. Ltd.",
+      description: [
+        "Developed responsive web applications using React.js, Next.js, and JavaScript.",
+        "Built reusable UI components and integrated REST APIs.",
+        "Managed application state using Redux Toolkit.",
+        "Worked closely with clients and teams to deliver scalable solutions.",
+        "Participated in requirement analysis, debugging, testing, and performance optimization.",
+      ],
+      period: "Oct 2021 – Dec 2025",
+      time: "4 Years 3 Months",
     },
   ];
 

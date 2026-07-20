@@ -4,7 +4,6 @@ import { Link } from 'react-router-dom';
 import { AiOutlineHome } from "react-icons/ai";
 import { IoFolderOpenOutline } from "react-icons/io5";
 import { RiBrain2Line } from "react-icons/ri";
-import { TbBrandYoutubeKids } from "react-icons/tb";
 import { MdWorkOutline } from "react-icons/md";
 import { CiMail } from "react-icons/ci";
 import { PiStudentBold } from "react-icons/pi";
@@ -31,9 +30,6 @@ const Header = () => {
         </Link>
         <Link to="/education" className="icon-link">
           <PiStudentBold className="icon" />
-        </Link>
-        <Link to="/youtube" className="icon-link">
-          <TbBrandYoutubeKids className="icon" />
         </Link>
         <Link to="/contact" className="icon-link">
           <CiMail className="icon" />

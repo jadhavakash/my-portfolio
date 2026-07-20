@@ -3,10 +3,8 @@ import { TbArrowRightCircle, TbDownload } from "react-icons/tb";
 import Projects from "./Projects";
 import Experience from "./Experience";
 import SkillsAndTools from "../pages/SkillsAndTools";
-import YouTube from "./Youtube";
 import Contact from "./Contact";
 import Education from "./Education";
-import GithubCalendar from "./GithubCalendar";
 
 const Home = () => {
   const contactRef = useRef(null);
@@ -19,12 +17,18 @@ const Home = () => {
   };
 
   const handleResumeClick = () => {
-    window.open('https://dinesh-pawar.netlify.app/Dinesh-Pawar-Resume.pdf', '_blank');
+    // Force browser to treat as file download, bypassing React Router
+    const link = document.createElement('a');
+    link.href = process.env.PUBLIC_URL + '/Akash-Jadhav-Resume.pdf';
+    link.setAttribute('download', 'Akash-Jadhav-Resume.pdf');
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
   };
 
   const stats = [
-    { value: "01+", label: "Years of", highlight: "Experience" },
-    { value: "03+", label: "Projects", highlight: "Completed" },
+    { value: "04+", label: "Years of", highlight: "Experience" },
+    { value: "04+", label: "Projects", highlight: "Completed" },
     { value: "01+", label: "Open Source", highlight: "Contribution" },
   ];
 
@@ -46,9 +50,8 @@ const Home = () => {
           </h1>
 
           <p className="max-w-2xl text-gray-400 font-light mt-6 text-[clamp(1rem,2vw,1.25rem)] leading-relaxed">
-            Full-Stack Web Developer &
-            <span className="text-white font-medium"> SaaS Builder </span>
-            focused on building scalable digital products. I turn complex ideas into simple, efficient, and impactful solutions that drive real growth
+            With 4+ years of experience, I build fast, scalable web and mobile applications using
+            <span className="text-white font-medium"> React, Next.js, React Native, Node.js, and Firebase</span>
           </p>
 
           {/* Action Buttons */}
@@ -102,14 +105,6 @@ const Home = () => {
 
         <section className="">
            <SkillsAndTools />
-        </section>
-
-        <section className="">
-           <GithubCalendar />
-        </section>
-
-        <section className="">
-           <YouTube />
         </section>
 
         <section ref={contactRef} className="">

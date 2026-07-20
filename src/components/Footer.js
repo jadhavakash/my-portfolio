@@ -8,7 +8,7 @@ const Footer = () => {
 
 
         <p className="text-[14px] mt-[10px] text-[#aaa]">
-  &copy; 2026 <strong className="font-bold">Dinesh Pawar</strong>. Built with ❤️. Open Source (MIT License)
+  &copy; 2026 <strong className="font-bold">Akash Jadhav</strong>. Built with ❤️. Open Source (MIT License)
 </p>
         
       </div>

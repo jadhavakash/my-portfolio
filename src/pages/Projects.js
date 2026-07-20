@@ -1,6 +1,6 @@
 import React from "react";
-import MERN from "../assets/mernEngineers.png";
-import Grohubz from "../assets/grohubz.png";
+import RootsFundMe from "../assets/rootsfundme.png";
+import SimpleRuns from "../assets/simpleruns.png";
 
 import { FaGithub } from "react-icons/fa";
 import { FaExternalLinkAlt } from "react-icons/fa";
@@ -9,21 +9,21 @@ import AnimatedButton from "../components/AnimatedButton";
 const projectsData = [
   {
     id: 1,
-    title: "Grohubz.com (SAAS)",
+    title: "RootsFundMe (Crowdfunding Platform)",
     description:
-      "Instagram DM automation platform for lead capture and engagement workflows.",
-    github: "https://github.com/DineshPawar7/grohubz.com",
-    live: "https://grohubz.com",
-    img: Grohubz,
+      "Crowdfunding platform that enables individuals, communities, and organizations to create fundraising campaigns and accept secure online donations.",
+    github: "",
+    live: "https://rootsfundme.ca/",
+    img: RootsFundMe,
   },
   {
-    id: 1,
-    title: "MERN Engineers (Agency Website)",
+    id: 2,
+    title: "SimpleRuns (Logistics Platform)",
     description:
-      "Freelance portfolio with pixel-perfect UI from Figma design.",
-    github: "https://github.com/DineshPawar7/MernEnginners",
-    live: "https://mernengineers.netlify.app",
-    img: MERN,
+      "Smart logistics platform providing delivery tracking, load sheet management, and real-time freight operations to improve efficiency and business productivity.",
+    github: "",
+    live: "https://simpleruns.com/",
+    img: SimpleRuns,
   },
 ];
 

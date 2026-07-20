@@ -18,7 +18,7 @@ const Resume = () => {
 
       <div className="flex-1 flex justify-center items-center overflow-hidden">
         <Document
-          file="/Dinesh-Pawar-Resume.pdf"
+          file="/Akash-Jadhav-Resume.pdf"
           onLoadSuccess={onLoadSuccess}
           loading={<p className="text-center">Loading PDF...</p>}
         >

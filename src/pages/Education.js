@@ -4,18 +4,18 @@ import { FaArrowRightLong } from "react-icons/fa6";
 const Education = () => {
   const educationData = [
     {
-      title: "B.Tech in Computer Science and Engineering",
-      institution: "Hi-Tech Institute of Technology, Aurangabad",
+      title: "Bachelor of Science in Computer Science",
+      institution: "K. K. Wagh College, Nashik",
       description:
-        "B.Tech in Computer Science with a basic foundation in programming and web development.",
-      period: "2021 - 2025",
+        "Completed a Bachelor's degree in Computer Science, building a strong foundation in programming, databases, algorithms, and software development.",
+      period: "2016 – 2019",
     },
     {
-      title: "Full Stack Web Development",
-      institution: "Internshala Trainings",
+      title: "Master of Computer Applications (MCA)",
+      institution: "Gokhale Education Society, Nashik",
       description:
-        "Completed comprehensive training covering front-end and back-end technologies, including real-world projects and hands-on development with React, Node.js, Express.js, JavaScript, and MongoDB.",
-      period: "2023 - 2024",
+        "Completed a Master's degree focused on advanced software development, web technologies, databases, and application development.",
+      period: "2021 – 2023",
     },
   ];
 

@@ -3,16 +3,12 @@ import { BrowserRouter as Router, Route, Routes, useLocation } from 'react-route
 import Home from './pages/Home';
 import Projects from './pages/Projects';
 import Experience from './pages/Experience';
-import Youtube from './pages/Youtube';
 import Header from './components/Header';
 import Footer from './components/Footer';
 import Card from './components/Card';
 import SkillsAndTools from './pages/SkillsAndTools';
 import Contact from './pages/Contact';
 import Education from './pages/Education';
-import Testimonials from './pages/Testimonials';
-import Button from './pages/Button';
-import GithubCalendar from './pages/GithubCalendar';
 import Resume from './pages/Resume';
 import About from './pages/About';
 import Grohubz from './pages/grohubz';
@@ -24,7 +20,6 @@ function AppContent() {
   return (
     <>
       <Header />
-      <Button />
 
       {/* 
           Yahan condition check ho rahi hai:
@@ -51,13 +46,10 @@ function AppContent() {
             <Route path="/SkillsAndTools" element={<SkillsAndTools />} />
             <Route path="/experience" element={<Experience />} />
             <Route path="/education" element={<Education />} />
-            <Route path="/github" element={<GithubCalendar />} />
-            <Route path="/youtube" element={<Youtube />} />
             <Route path="/contact" element={<Contact />} />
-            <Route path="/testimonials" element={<Testimonials />} />
             <Route path="/resume" element={<Resume />} />
             <Route path="/about" element={<About />} />
-            <Route path="/grohubz" element={<Grohubz />} />
+            {/* <Route path="/grohubz" element={<Grohubz />} /> */}
           </Routes>
         </div>
       </div>

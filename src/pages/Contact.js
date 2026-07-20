@@ -30,8 +30,11 @@ const Contact = () => {
         setFormData({ name: "", email: "", mobile: "", message: "" });
       })
       .catch((error) => {
-        console.error("Error sending email:", error);
-        alert("Failed to send message, please try again.");
+        console.error("EmailJS Error:", error);
+        console.log("Service ID:", serviceID);
+        console.log("Template ID:", templateID);
+        console.log("Public Key:", publicKey);
+        alert("Failed to send message, please try again. Error: " + (error?.text || error?.message || JSON.stringify(error)));
       })
       .finally(() => setIsSending(false));
   };
@@ -57,12 +60,12 @@ const Contact = () => {
           </div>
           <div className="bg-[#1a1a1a] border border-white/10 p-6 rounded-3xl transition-all duration-500 hover:border-primary/40">
             <h3 className="text-primary font-semibold text-lg mb-2">Email</h3>
-            <p className="text-white/90 break-all font-medium">dineshpawar.dev@gmail.com</p>
+            <p className="text-white/90 break-all font-medium">akashjadhav1024@gmail.com</p>
             
           </div>
            <div className="bg-[#1a1a1a] border border-white/10 p-6 rounded-3xl transition-all duration-500 hover:border-primary/40">
             <h3 className="text-primary font-semibold text-lg mb-2">Mobile</h3>
-            <p className="text-white/90 break-all font-medium">+91 8446862383</p>
+            <p className="text-white/90 break-all font-medium">+91 7666071269</p>
             
           </div>
         </div>

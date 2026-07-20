@@ -3,9 +3,9 @@ import "../styles/About.css";
 const About = () => {
   return (
     <div className="about-container">
-      <h1>About Dinesh Pawar</h1>
+      <h1>About Akash Jadhav</h1>
       <p>
-        Hello! I'm <strong>Dinesh Pawar</strong>, a passionate and dedicated <strong>Full Stack Developer</strong> with a strong foundation in modern web technologies.
+        Hello! I'm <strong>Akash Jadhav</strong>, a passionate and dedicated <strong>Full Stack Developer</strong> with a strong foundation in modern web technologies.
         I specialize in building fast, responsive, and user-friendly web applications using technologies like React, Node.js, Express, and MongoDB.
       </p>
       <p>
@@ -18,19 +18,19 @@ const About = () => {
 
       <h2>Contact Information</h2>
       <ul>
-        <li><strong>Name:</strong> Dinesh Pawar</li>
+        <li><strong>Name:</strong> Akash Jadhav</li>
         <li><strong>Profession:</strong> Full Stack Developer</li>
-        <li><strong>Mobile:</strong> +91-8446862383</li>
-        <li><strong>Email:</strong> dineshpawarr07@gmail.com</li>
+        <li><strong>Mobile:</strong> +91-7666071269</li>
+        <li><strong>Email:</strong> akashjadhav1024@gmail.com</li>
       </ul>
 
       <h2>Connect with Me</h2>
       <ul>
-        <li><strong>LinkedIn:</strong> https://www.linkedin.com/in/dineshpawar07/</li>
-        <li><strong>GitHub:</strong> https://github.com/dineshpawar</li>
-        <li><strong>Instagram:</strong> https://www.instagram.com/dineshpawarr07</li>
-        <li><strong>Portfolio:</strong> https://dinesh-pawar.netlify.app/</li>
-        <li><strong>Youtube:</strong> https://www.youtube.com/@DineshPawarr07</li>
+        <li><strong>LinkedIn:</strong> https://www.linkedin.com/in/akash-jadhav10/</li>
+        <li><strong>GitHub:</strong> https://github.com/akashjadhav</li>
+        <li><strong>Instagram:</strong> https://www.instagram.com/akashjadhav</li>
+        <li><strong>Portfolio:</strong> https://akash-jadhav.netlify.app/</li>
+        <li><strong>Youtube:</strong> https://www.youtube.com/@AkashJadhav</li>
       </ul>
     </div>
   );

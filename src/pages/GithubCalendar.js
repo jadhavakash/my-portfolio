@@ -10,7 +10,7 @@ const GithubCalendar = () => {
       <div className="w-full bg-[#1a1a1a] border border-white/10 p-2 md:p-4 rounded-lg md:rounded-3xl">
         
        <img
-  src="https://ghchart.rshah.org/00ff00/DineshPawar7"
+  src="https://ghchart.rshah.org/00ff00/akashjadhav"
   alt="GitHub Contributions"
   className="w-full rounded-xl"
 />

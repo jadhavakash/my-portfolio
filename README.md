@@ -1,8 +1,8 @@
-# 🚀 Dinesh Pawar Portfolio Website  
+# 🚀 Akash Jadhav Portfolio Website  
 A fully responsive **Portfolio Website** built with **React.js** featuring **YouTube Video Fetching**, smooth animations, and modern UI design.  
 
-🔹 **Live Demo:** [https://dinesh-pawar.netlify.app/]  
-🔹 **GitHub Repo:** [https://github.com/DineshPawar7/DineshPawar-Portfolio07]  
+🔹 **Live Demo:** [https://akash-jadhav.netlify.app/]  
+🔹 **GitHub Repo:** [https://github.com/akashjadhav/AkashJadhav-Portfolio]  
 
 ---
 
@@ -36,8 +36,7 @@ Special thanks to the creators of the stunning designs that inspired this projec
 
 ## 📥 Installation  
 ```bash
-git clone https://github.com/DineshPawar7/DineshPawar-Portfolio07.git  
-cd DineshPawar-Portfolio07  
+git clone https://github.com/akashjadhav/AkashJadhav-Portfolio.git  
+cd AkashJadhav-Portfolio  
 npm install  
 npm start  
-
