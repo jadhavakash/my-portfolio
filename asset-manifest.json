@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/my-portfolio/static/css/main.a8c1b6d7.css",
+    "main.js": "/my-portfolio/static/js/main.11655461.js",
+    "static/js/511.0642ca57.chunk.js": "/my-portfolio/static/js/511.0642ca57.chunk.js",
+    "static/media/logo.png": "/my-portfolio/static/media/logo.376f752f6be9348aefae.png",
+    "static/media/simpleruns.png": "/my-portfolio/static/media/simpleruns.3d4da8042770e154358b.png",
+    "static/media/rootsfundme.png": "/my-portfolio/static/media/rootsfundme.4ed9e6222d6c1f5504d2.png",
+    "index.html": "/my-portfolio/index.html",
+    "main.a8c1b6d7.css.map": "/my-portfolio/static/css/main.a8c1b6d7.css.map",
+    "main.11655461.js.map": "/my-portfolio/static/js/main.11655461.js.map",
+    "511.0642ca57.chunk.js.map": "/my-portfolio/static/js/511.0642ca57.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a8c1b6d7.css",
+    "static/js/main.11655461.js"
+  ]
+}
